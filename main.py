@@ -6,7 +6,7 @@ meeting to <output dir>/entry.txt.
 """
 import os
 
-LINE = "Sorry I missed standup \u2014 the lift stalled between floors with a cellist who wouldn't let anyone out until he'd finished the Bach suite."
+LINE = "Sorry I missed standup \u2014 the lift died between floors with a magician in it and he wouldn't open the doors until someone picked a card."
 
 
 def main():
